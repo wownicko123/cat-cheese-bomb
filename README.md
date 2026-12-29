@@ -11,6 +11,8 @@ A cat with a suction gun is after the treasure fish, but the dogs drop bombs and
 - **Rats:** throw slimy yellow cheese and they drop your fish and go away.
 - **Bombs:** stay out of the red circle. Your gun pulls bombs too!
 
+**Ocean level:** level 2 goes underwater, with a swimming cat, paddling dogs, sea rats, spiky sea mines, sea cheese and white bones. The Ocean level button on the title screen takes you straight there.
+
 | | Computer | Phone or tablet |
 |---|---|---|
 | Move | WASD or arrow keys | Drag on the sand |
